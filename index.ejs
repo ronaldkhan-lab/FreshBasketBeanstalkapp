@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FreshBasket</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 60px;
+            background-color: #f4fff4;}
+
+        .container {
+            background: white;
+            width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px lightgray;}
+
+        h1 {color: green;}
+
+        .info {
+            margin-top: 20px;
+            font-size: 18px;}
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>FreshBasket</h1>
+
+    <p>
+        Connecting Sydney growers with home cooks.
+    </p>
+
+    <div class="info">
+        <p><strong>Database Status:</strong> <%= dbStatus %></p>
+        <p><strong>Total Visits:</strong> <%= visitCount %></p>
+        <p><strong>Database Time:</strong> <%= serverTime %></p>
+    </div>
+</div>
+</body>
+</html>
